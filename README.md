@@ -1,0 +1,2 @@
+# django-projektas
+Django projektas
